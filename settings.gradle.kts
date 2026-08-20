@@ -1,0 +1,1 @@
+rootProject.name = "BaiKiemTraGiuaKy_Module2"
